@@ -1,0 +1,11 @@
+Philosophy
+Quality assurance and enforcement is a non-negotiable in every aspect of any business. In Software and Engineering vocations, the essentiality of QA is realized as dedicating specific effort to maintaining tangible trust, both within the business and facing the market. While there can certainly be value in embedding dedicated QA in normally uncommon places like business development and design, sales and customer success, and even the upper levels of leadership, the impeccable delivery of quality in all of these things is essential for the health and success of all business dealings. 
+
+Software and Technology QA Strategy
+"How will we verify" is a question to be answered at every phase before even getting started, or at minimum in parallel. I'll use but two examples traditionally outside of the vocation of QA itself. Project Managers need to tell the Product team how they will evaluate the solution to expectation. They'll also need this same comparison to give visibility upstream. Designers need to match their solutions to the PM expectations and translate it to the development and testing teams for clarity of detail. 
+How QA fits in everywhere:
+A test-focused role is embedded or at least closely aligned with all development teams.
+
+
+Barycenter of Flexibility and Inflexibility
+There is no one-size-fits-all when it comes to Quality. Any given solution for a fundamental world problem requires ample customization in terms of approach and the details of process and delivery. The non-negotiable is quality: If we deliver unreliable solutions, then solutions they are not. No professional is in the business of intentionally delivering frustrations. So let's be steadfast together to not only "build" to value, but also to "ensure" the end result (and the steps along the way) reinforce that what we're putting out there consistently and steadfastly relieves the end user of their doubts, compounding the streamlining of value not only from us to our users, but from our users to theirs and forever down the stream.
