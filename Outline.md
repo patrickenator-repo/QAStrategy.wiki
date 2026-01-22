@@ -8,5 +8,5 @@ This project is used to outline what it looks like to have a strong Quality stra
 * Approaching quality-focus with Agility as scalable from the outset of all endeavors.
 * Building the artifacts of quality that support individual contributors, management, leadership, and customers.
 * Fostering support to and from other contributing vocations. No Accidental Adversaries!
-* Measureing quality and productivity.
+* Measuring quality and productivity.
 * Workforce development: Skills to hire, modalities of functional effort, and paths to growth.
