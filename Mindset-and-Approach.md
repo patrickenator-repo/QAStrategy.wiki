@@ -12,6 +12,6 @@ Regardless of technical skills (Playwright/Seleinum/Cypress, etc), the essential
 Perils
 Personalization of approach is important. Its exemplary to build a diverse team which an influence each other with their strengths and show examples of areas to avoid. Some mindsets that are potentially dangerous when it comes to QA:
 * **Blindly accepting.** QA understands that everyone is putting their best effort in terms of requirements, business analysis, design, development, and deployment. But we have to make sure not to slip into a practice of just verifying to the letter of what's been handed to us. Our value is `only` realized by reading between the lines, expanding on ideas, clarifying ambiguity, and being masterful in our approach to validation. As a QA, to not question is to be lazy. And any business that promotes blind trust in nearly any role is doing a disservice to their customers.
-
+* **Uncompromising.** Obviously, this is the balance point of the personality "detriments". The art of knowing when to hold the line tempered with the correct application of realizing "Perfect is the enemy of the good" must be as yin and yang.
 
 * 
