@@ -8,6 +8,7 @@ Regardless of technical skills (Playwright/Seleinum/Cypress, etc), the essential
 * **Domain expertise.** The Testing must be designed and implemented by someone who deeply understands the existing functionality.
 * **Effectively Communicative.** When we see something, we say something. When we have doubts, we ask for collaboration to accurize our understanding.
 * **Nimble with the ability to stand firm.** Requirements change, new information comes to light. QA has to be able to constantly adapt without sacrificing standards or allowing more compromise than is acceptable by the end user.
+* **Mastery tempered with humility.**
 
 Perils
 Personalization of approach is important. Its exemplary to build a diverse team which an influence each other with their strengths and show examples of areas to avoid. Some mindsets that are potentially dangerous when it comes to QA:
