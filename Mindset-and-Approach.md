@@ -1,0 +1,8 @@
+Dispelling stereotypes: 
+QA is not a profession of afterthought. It is not a "lesser" function than software engineering. And it is certainly not a place where businesses should shove lower-achiever's to check boxes: "Oh we have QA, our software is tested". That is disingenuous to say the least. Just like there is no place in software development for the unmotivated engineer, there is probably even less room for that in the QA space. Afterall - QA are the final protectors before customers get eyes on what we've built together.
+
+Regardless of technical skills (Playwright/Seleinum/Cypress, etc), the essential foundation of the QA function is mindset. A carefully constructed combination of machine and human analysis, applied through a lens of vicarious exercising of technology at every phase before a release. And ideally, in production after the release too! The attributes and modalities that make up a successful QA Professional include:
+* Being Detail Oriented.
+* Trusting but verifying. We rely on other roles to spec requirements, and we have both the power to accept and duty to reject the implementation based on not only whether the requirements were met, but whether the requirements themselves were sufficient.
+* Domain expertise. The Testing must be designed and implemented by someone who deeply understands the existing functionality.
+* Effectively Communicative. When we see something, we say something. When we have doubts, we ask for collaboration to accurize our understanding.
